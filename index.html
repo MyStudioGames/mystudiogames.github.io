@@ -13,7 +13,18 @@
       background-position: center;   /* Centers the image */
       background-repeat: no-repeat;  /* Stops it from tiling */
       background-attachment: fixed;  /* Keeps it still when scrolling */
-      alingment: center;
+      text-align: center;
+      /* Option A: Center via the parent container */
+.hero {
+  text-align: center;
+}
+
+/* Option B: Center the image itself */
+img.centered {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%; /* Keeps it responsive on smaller screens */
+}
     }
   </style>
 </head>
